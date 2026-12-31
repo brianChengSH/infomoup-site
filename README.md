@@ -1,6 +1,6 @@
 # Infomoup company website
 
-Public company information for INFOMOUP PTE. LTD., Singapore. TuTu product services remain at https://asktutu.ai/.
+Public company information for INFOMOUP PTE. LTD., Singapore.
 
 This repository contains an informational static website. It has no accounts, checkout, forms, analytics, cookies or application backend. The browser loads no third-party scripts, fonts or images.
 
@@ -14,7 +14,7 @@ GitHub Pages serves the root of the `main` branch. Changes are published from re
 
 Before a DNS change, verify domain ownership in the repository owner's GitHub Pages settings and configure the site's custom domain. Preserve email DNS and record the existing website values for rollback. Use the current [GitHub custom domain instructions](https://docs.github.com/en/pages/configuring-a-custom-domain-for-your-github-pages-site/managing-a-custom-domain-for-your-github-pages-site).
 
-Keep internal records, credentials, registration documents and user information outside this public repository. Source content, CSS and the text favicon were created for this website. No third-party images or fonts are included.
+Keep internal records, credentials, registration documents and user information outside this public repository. The site uses original HTML, CSS and SVG artwork. The Singapore scene in assets/day.jpg is an AI-generated illustration used inside the headline. It does not depict company premises. No external assets are loaded.
 
 ## Updating
 
