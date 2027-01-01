@@ -48,7 +48,7 @@ h1{margin-left:-.05em;font-weight:700;line-height:.89;font-size:calc(var(--size)
 .out .arrow{transition:transform .2s}
 .out:hover .arrow{transform:translate(2px,-2px) rotate(-45deg)}
 .contact .desc{font-size:16px;max-width:38em}
-.contact .out{font-size:clamp(24px,2.3vw,42px)}
+.contact .out{margin-top:0;font-size:clamp(24px,2.3vw,42px)}
 footer{gap:32px;font-size:14px;padding-block:28px}
 footer span{margin-right:auto}
 footer a{gap:6px;min-height:44px}
